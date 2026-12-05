@@ -1,0 +1,15 @@
+# Build outputs
+reduction_benchmark
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# IDE
+.vs/
+.vscode/
+.idea/
+x64/
+Debug/
+Release/
